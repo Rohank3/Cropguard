@@ -1,0 +1,9 @@
+Garbage
+Potato_Early_Blight
+Potato_Healthy
+Rice_Blast
+Rice_Healthy
+Rice_Tungro
+Tomato_Bacterial_Spot
+Tomato_Early_Blight
+Tomato_Healthy
